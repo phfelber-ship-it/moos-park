@@ -193,6 +193,17 @@ const CHECKS: CheckDef[] = [
     run: (origin) => checkPageHasForm(origin, "/eventlocation", /Veranstaltungsort/i),
   },
   {
+    // Gemeinsame Vorlage (LocationLandingTemplate) mit EventRequestForm fuer die
+    // Standort-Seiten /eventlocation-augsburg, -bayern, -ingolstadt, -mieten und
+    // -region. Ueberwacht wird stellvertretend /eventlocation-region; die
+    // anderen vier stehen in SKIP (discoverNewForms), weil sie dieselbe
+    // Vorlage und dasselbe Formular nutzen.
+    name: "Standort-Seiten-Anfrage",
+    pageUrl: "/eventlocation-region",
+    kind: "page-load",
+    run: (origin) => checkPageHasForm(origin, "/eventlocation-region", /Veranstaltungsort/i),
+  },
+  {
     name: "Firmenevent-Anfrage",
     pageUrl: "/firmenevents",
     kind: "submission",
@@ -289,10 +300,11 @@ async function discoverNewForms(origin: string): Promise<FormCheckResult[]> {
     "/faq",
     "/clubcard",
     "/erleben",
-    // Nutzen alle dieselbe CompanyEventRequestForm-Komponente + dieselbe
-    // /api/firmenanfrage-Route wie /firmenevents (siehe Firmenevent-Anfrage
-    // oben in CHECKS) - kein eigener Submission-Test noetig, sonst wuerden
-    // sie bei jedem Lauf faelschlich als "neu entdeckt" gemeldet.
+    // Nutzen alle dieselbe LocationLandingTemplate-Vorlage mit demselben
+    // EventRequestForm wie /eventlocation-region (siehe "Standort-Seiten-
+    // Anfrage" oben in CHECKS, dort stellvertretend ueberwacht) - kein eigener
+    // Check noetig, sonst wuerden sie bei jedem Lauf faelschlich als "neu
+    // entdeckt" gemeldet.
     "/eventlocation-augsburg",
     "/eventlocation-bayern",
     "/eventlocation-ingolstadt",
