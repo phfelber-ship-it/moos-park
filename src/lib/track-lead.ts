@@ -8,7 +8,8 @@
 // Bewusst KEINE personenbezogenen Daten (Name, E-Mail, Telefon, Firma,
 // Nachricht) im Ereignis: nur welches Formular und fuer welche Zielgruppe.
 // Im GTM: Trigger "Benutzerdefiniertes Ereignis" = lead_submit, Bedingung
-// lead_type = firma, feuert das Meta-Ereignis "Lead" am Firmenevent-Pixel.
+// lead_type = firma, feuert das Meta-Ereignis "Lead" am Pixel AllPages
+// (ein gemeinsamer Pixel; Firmen werden ueber Zielgruppen nach URL getrennt).
 
 export type LeadForm =
   | "firmenevents"
