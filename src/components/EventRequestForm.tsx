@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { sendContactMail } from "@/lib/clubscale";
 import { logInboxAwaited } from "@/lib/inbox-client";
+import { trackLead } from "@/lib/track-lead";
 import HoneypotField from "@/components/HoneypotField";
 import FlipText from "@/components/FlipText";
 
@@ -66,6 +67,7 @@ export default function EventRequestForm() {
     }).catch((err) => {
       console.error("Clubscale-Mail (Veranstaltungsanfrage) fehlgeschlagen:", err);
     });
+    if (ok) trackLead("veranstaltungsanfrage");
     setStatus(ok ? "sent" : "error");
   };
 
