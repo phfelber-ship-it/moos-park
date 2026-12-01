@@ -3,6 +3,7 @@
 import { useState } from "react";
 import HoneypotField from "@/components/HoneypotField";
 import FlipText from "@/components/FlipText";
+import { trackLead } from "@/lib/track-lead";
 
 const EVENT_TYPES = [
   "Sommerfest",
@@ -66,6 +67,7 @@ export default function CompanyEventRequestForm() {
         }),
       });
       if (!res.ok) throw new Error("failed");
+      trackLead("firmenevents");
       setStatus("sent");
     } catch {
       setStatus("error");

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useRouter } from "next/navigation";
 import HoneypotField from "@/components/HoneypotField";
 import FlipText from "@/components/FlipText";
+import { trackLead } from "@/lib/track-lead";
 
 const ANREDEN = ["Herr", "Frau", "Divers"];
 
@@ -111,6 +112,7 @@ export default function EventExperienceForm({
         }),
       });
       if (!res.ok) throw new Error("failed");
+      trackLead("event_experience");
       router.push(confirmationHref);
     } catch {
       setStatus("error");
