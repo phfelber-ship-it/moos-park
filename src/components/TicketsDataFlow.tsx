@@ -110,6 +110,7 @@ export default function TicketsDataFlow({
         w.dataLayer = w.dataLayer || [];
         w.dataLayer.push({
           event: "add_to_cart",
+          event_id: eventId,
           currency: "EUR",
           value: cartItems.reduce((sum, i) => sum + i.price * i.quantity, 0),
           items: cartItems,
