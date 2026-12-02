@@ -59,6 +59,7 @@ export default function PurchaseConfirmation({
           w.dataLayer.push({
             event: "purchase_confirmed",
             transaction_id: purchaseRequest.id,
+            event_id: purchaseRequest.eventID,
             value: Math.round(purchaseRequest.total) / 100,
             currency: "EUR",
           });

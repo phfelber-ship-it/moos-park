@@ -10,6 +10,7 @@ import {
 } from "@/lib/clubscale";
 import TicketSelector from "@/components/TicketSelector";
 import TicketsCta from "@/components/TicketsCta";
+import TrackViewEvent from "@/components/TrackViewEvent";
 import ReadMore from "@/components/ReadMore";
 import FlipText from "@/components/FlipText";
 
@@ -83,6 +84,7 @@ export default async function EventDetailPage({
 
   return (
     <div className="mx-auto max-w-2xl px-6 pb-16 pt-32">
+      <TrackViewEvent eventId={event.id} eventName={event.name} />
       {event.thumbnail?.presignedURL && (
         <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-foreground/5">
           <Image
