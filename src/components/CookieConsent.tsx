@@ -71,6 +71,20 @@ function saveConsent(consent: Consent) {
       // egal - Reload folgt ohnehin
     }
     window.location.reload();
+    return;
+  }
+
+  // Erweiterung: War der Tag Manager schon geladen (Statistik war an) und
+  // kommt jetzt Marketing dazu, wuerden die Meta-Tags erst beim naechsten
+  // Seitenaufruf feuern - der Tag Manager holt blockierte Tags nicht nach.
+  // Ein einmaliges Neuladen sorgt dafuer, dass der Seitenaufruf sofort zaehlt.
+  const marketingAdded =
+    previous &&
+    previous.statistics &&
+    !previous.marketing &&
+    consent.marketing;
+  if (marketingAdded) {
+    window.location.reload();
   }
 }
 
