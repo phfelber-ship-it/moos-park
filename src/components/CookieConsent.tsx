@@ -147,7 +147,7 @@ export default function CookieConsent() {
           </p>
           <p className="mt-2 text-sm leading-relaxed text-foreground/70">
             Mit Cookies zeigen wir dir passende Events und verbessern unsere
-            Website für dich. Dafür nutzen wir Dienste von Google und Meta.{" "}
+            Website für dich. Dafür nutzen wir Dienste von Google, Meta und TikTok.{" "}
             <Link
               href="/datenschutz"
               className="font-bold text-foreground/80 underline"
@@ -189,8 +189,9 @@ export default function CookieConsent() {
                 <div>
                   <p className="font-black text-foreground">Marketing</p>
                   <p className="mt-1 text-xs leading-relaxed text-foreground/60">
-                    Meta Pixel (Facebook und Instagram): zeigt uns, ob unsere
-                    Werbung wirkt, und hilft, dir passende Events zu zeigen.
+                    Meta Pixel (Facebook und Instagram), TikTok Pixel und
+                    Google Ads: zeigen uns, ob unsere Werbung wirkt, und
+                    helfen, dir passende Events zu zeigen.
                   </p>
                 </div>
                 <Toggle
