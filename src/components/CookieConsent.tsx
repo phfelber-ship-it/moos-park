@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import FlipText from "@/components/FlipText";
 
 export type Consent = {
@@ -134,79 +135,135 @@ export default function CookieConsent() {
   };
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-50 border-t border-foreground/10 bg-background/95 p-5 backdrop-blur sm:p-6">
-      <div className="mx-auto max-w-3xl">
-        <p className="text-sm font-black uppercase tracking-wide text-foreground">
-          🍪 Wir nutzen Cookies
-        </p>
-        <p className="mt-2 text-sm text-foreground/70">
-          Wir verwenden Cookies, um unsere Website und eure Erfahrung zu
-          verbessern. Notwendige Cookies sind für den Betrieb der Seite
-          erforderlich, Statistik- und Marketing-Cookies helfen uns, die
-          Seite zu optimieren.
-        </p>
+    <div
+      role="dialog"
+      aria-label="Cookie-Einstellungen"
+      className="fixed inset-x-0 bottom-0 z-50 max-h-[92vh] overflow-y-auto border-t border-foreground/10 bg-background/95 p-5 shadow-[0_-12px_40px_rgba(0,0,0,0.35)] backdrop-blur sm:p-6"
+    >
+      <div className="mx-auto flex max-w-4xl flex-col gap-5 md:flex-row md:items-end md:justify-between md:gap-8">
+        <div className="md:max-w-xl">
+          <p className="text-sm font-black uppercase tracking-wide text-foreground">
+            🍪 Für dein bestes Erlebnis
+          </p>
+          <p className="mt-2 text-sm leading-relaxed text-foreground/70">
+            Mit Cookies zeigen wir dir passende Events und verbessern unsere
+            Website für dich. Dafür nutzen wir Dienste von Google und Meta.{" "}
+            <Link
+              href="/datenschutz"
+              className="font-bold text-foreground/80 underline"
+            >
+              (Datenschutz)
+            </Link>
+          </p>
 
-        {details && (
-          <div className="mt-4 flex flex-col gap-3 rounded-xl border border-foreground/10 p-4 text-sm">
-            <label className="flex items-center justify-between gap-4 opacity-60">
-              <span>Notwendig (immer aktiv)</span>
-              <input type="checkbox" checked disabled />
-            </label>
-            <label className="flex items-center justify-between gap-4">
-              <span>Statistik</span>
-              <input
-                type="checkbox"
-                checked={statistics}
-                onChange={(e) => setStatistics(e.target.checked)}
-              />
-            </label>
-            <label className="flex items-center justify-between gap-4">
-              <span>Marketing</span>
-              <input
-                type="checkbox"
-                checked={marketing}
-                onChange={(e) => setMarketing(e.target.checked)}
-              />
-            </label>
-          </div>
-        )}
+          {details && (
+            <div className="mt-4 flex flex-col divide-y divide-foreground/10 rounded-xl border border-foreground/10 text-sm">
+              <div className="flex items-start justify-between gap-4 p-4 opacity-70">
+                <div>
+                  <p className="font-black text-foreground">Notwendig</p>
+                  <p className="mt-1 text-xs leading-relaxed text-foreground/60">
+                    Grundlegende Funktionen der Website, zum Beispiel
+                    Ticketkauf und Speichern deiner Cookie-Auswahl. Immer
+                    aktiv.
+                  </p>
+                </div>
+                <span className="shrink-0 text-xs font-black uppercase tracking-wide text-foreground/50">
+                  Immer aktiv
+                </span>
+              </div>
+              <div className="flex items-start justify-between gap-4 p-4">
+                <div>
+                  <p className="font-black text-foreground">Statistik</p>
+                  <p className="mt-1 text-xs leading-relaxed text-foreground/60">
+                    Google Analytics, Google Tag Manager und Metricool helfen
+                    uns zu verstehen, wie die Website genutzt wird.
+                  </p>
+                </div>
+                <Toggle
+                  label="Statistik"
+                  checked={statistics}
+                  onChange={setStatistics}
+                />
+              </div>
+              <div className="flex items-start justify-between gap-4 p-4">
+                <div>
+                  <p className="font-black text-foreground">Marketing</p>
+                  <p className="mt-1 text-xs leading-relaxed text-foreground/60">
+                    Meta Pixel (Facebook und Instagram): zeigt uns, ob unsere
+                    Werbung wirkt, und hilft, dir passende Events zu zeigen.
+                  </p>
+                </div>
+                <Toggle
+                  label="Marketing"
+                  checked={marketing}
+                  onChange={setMarketing}
+                />
+              </div>
+            </div>
+          )}
+        </div>
 
-        <div className="mt-4 flex flex-wrap items-center gap-3">
+        <div className="flex w-full flex-col items-stretch gap-2 md:w-72 md:shrink-0">
           <button
             onClick={acceptAll}
-            className="rounded-lg bg-accent-lime px-6 py-2.5 text-xs font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+            className="rounded-lg bg-accent-lime px-6 py-3.5 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-[1.02]"
           >
             <FlipText text="Alle akzeptieren" />
           </button>
+          {/* Ablehnen bewusst gleich gross und gut lesbar (gleichwertig zu
+              "Alle akzeptieren"), damit die Entscheidung frei bleibt. */}
           <button
             onClick={rejectAll}
-            className="rounded-lg border border-foreground/20 px-6 py-2.5 text-xs font-black uppercase tracking-wide text-foreground"
+            className="rounded-lg border border-foreground/40 px-6 py-3.5 text-sm font-black uppercase tracking-wide text-foreground transition-colors hover:border-foreground"
           >
-            <FlipText text="Nur notwendige" />
+            <FlipText text="Ablehnen" />
           </button>
           {details ? (
             <button
               onClick={saveSelection}
-              className="rounded-lg border border-foreground/20 px-6 py-2.5 text-xs font-black uppercase tracking-wide text-foreground"
+              className="rounded-lg border border-foreground/20 px-6 py-2.5 text-xs font-black uppercase tracking-wide text-foreground transition-colors hover:border-foreground"
             >
               <FlipText text="Auswahl speichern" />
             </button>
           ) : (
             <button
               onClick={() => setDetails(true)}
-              className="text-xs font-bold text-foreground/60 underline"
+              className="py-1.5 text-center text-xs font-bold text-foreground/60 underline"
             >
               Einstellungen
             </button>
           )}
-          <a
-            href="/datenschutz"
-            className="text-xs font-bold text-foreground/60 underline"
-          >
-            Datenschutz
-          </a>
         </div>
       </div>
     </div>
+  );
+}
+
+function Toggle({
+  label,
+  checked,
+  onChange,
+}: {
+  label: string;
+  checked: boolean;
+  onChange: (value: boolean) => void;
+}) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={checked}
+      aria-label={label}
+      onClick={() => onChange(!checked)}
+      className={`relative mt-0.5 h-6 w-11 shrink-0 rounded-full transition-colors ${
+        checked ? "bg-accent-lime" : "bg-foreground/25"
+      }`}
+    >
+      <span
+        className={`absolute top-0.5 h-5 w-5 rounded-full bg-white transition-all ${
+          checked ? "left-[22px]" : "left-0.5"
+        }`}
+      />
+    </button>
   );
 }
