@@ -30,7 +30,7 @@ export default function Hero({
   videoUrl?: string | null;
 }) {
   return (
-    <section className="relative flex h-[100vh] items-end overflow-hidden text-center text-white sm:h-[85vh]">
+    <section className="relative flex h-svh items-end overflow-hidden text-center text-white sm:h-[85vh]">
       <HeroBackground images={images} videoUrl={videoUrl} />
 
       {/* Weicher Übergang in die Seitenfarbe, kein harter Schnitt zu "Aktuelle Events" */}
@@ -41,7 +41,7 @@ export default function Hero({
         initial="hidden"
         whileInView="show"
         viewport={{ once: true, amount: 0.4 }}
-        className="relative z-10 mx-auto flex max-w-2xl flex-col items-center px-6 pb-4 pt-36 sm:pb-16 sm:pt-0"
+        className="relative z-10 mx-auto flex max-w-2xl flex-col items-center px-6 pb-10 pt-36 sm:pb-16 sm:pt-0"
       >
         <motion.span
           variants={item}
