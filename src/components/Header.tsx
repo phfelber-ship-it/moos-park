@@ -55,11 +55,16 @@ export default function Header() {
 
   return (
     <>
+      {/* Mobil: durchgehende Kopfleiste mit Logo links und Menue rechts. */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none fixed inset-x-0 top-0 z-[45] h-16 border-b border-foreground/10 bg-background/85 backdrop-blur sm:hidden"
+      />
       <button
         ref={btnRef}
         onClick={toggle}
         aria-label={open ? "Menü schließen" : "Menü öffnen"}
-        className={`fixed left-2 top-2 z-50 sm:left-4 sm:top-4 ${CIRCLE_BTN}`}
+        className={`fixed right-3 top-[9px] z-50 sm:left-4 sm:right-auto sm:top-4 ${CIRCLE_BTN}`}
       >
         <span className="relative flex h-[22px] w-[22px] items-center justify-center text-black">
           <svg
@@ -100,14 +105,14 @@ export default function Header() {
       <Link
         href="/"
         aria-label="moos.park Startseite"
-        className="fixed left-1/2 top-2 z-50 -translate-x-1/2 sm:top-4"
+        className="fixed left-3 top-2 z-50 sm:left-1/2 sm:top-4 sm:-translate-x-1/2"
       >
         <Image
           src="/images/logo.png"
           alt="moos.park"
           width={88}
           height={88}
-          className="w-16 sm:w-20"
+          className="w-12 sm:w-20"
           priority
         />
       </Link>
@@ -115,7 +120,7 @@ export default function Header() {
       <Link
         href="/tickets"
         aria-label="Tickets kaufen"
-        className="fixed right-2 top-2 z-50 flex h-[46px] w-[46px] items-center justify-center rounded-full bg-accent-lime text-black shadow-[var(--header-shadow)] transition-[transform,box-shadow] duration-300 ease-out hover:scale-105 sm:right-4 sm:top-4"
+        className="fixed right-2 top-2 z-50 hidden h-[46px] w-[46px] items-center justify-center rounded-full bg-accent-lime text-black shadow-[var(--header-shadow)] transition-[transform,box-shadow] duration-300 ease-out hover:scale-105 sm:right-4 sm:top-4 sm:flex"
       >
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
           <path
@@ -132,6 +137,13 @@ export default function Header() {
             strokeLinecap="round"
           />
         </svg>
+      </Link>
+
+      <Link
+        href="/tickets"
+        className="fixed right-[66px] top-[13px] z-50 flex h-[38px] items-center gap-1.5 rounded-full bg-accent-lime px-4 text-xs font-black uppercase tracking-wide text-black transition-transform duration-300 ease-out hover:scale-105 sm:hidden"
+      >
+        Tickets
       </Link>
 
       <div
@@ -218,7 +230,7 @@ export default function Header() {
         </nav>
       </div>
 
-      <div className="fixed left-[62px] top-[29px] z-50 sm:left-[80px] sm:top-[37px]">
+      <div className="fixed left-[68px] top-[19px] z-50 sm:left-[80px] sm:top-[37px]">
         <ThemeToggle />
       </div>
     </>
