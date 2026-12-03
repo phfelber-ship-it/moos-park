@@ -217,21 +217,21 @@ export default function CookieConsent() {
           <div className="grid grid-cols-2 gap-2">
             <button
               onClick={rejectAll}
-              className="rounded-lg border border-foreground/40 px-3 py-3 text-xs font-black uppercase tracking-wide text-foreground transition-colors hover:border-foreground"
+              className="rounded-lg border border-white/40 bg-neutral-900 px-3 py-3 text-xs font-black uppercase tracking-wide text-white transition-colors hover:border-white"
             >
               <FlipText text="Nur essenzielle" />
             </button>
             {details ? (
               <button
                 onClick={saveSelection}
-                className="rounded-lg border border-foreground/40 px-3 py-3 text-xs font-black uppercase tracking-wide text-foreground transition-colors hover:border-foreground"
+                className="rounded-lg border border-white/40 bg-neutral-900 px-3 py-3 text-xs font-black uppercase tracking-wide text-white transition-colors hover:border-white"
               >
                 <FlipText text="Auswahl speichern" />
               </button>
             ) : (
               <button
                 onClick={() => setDetails(true)}
-                className="rounded-lg border border-foreground/40 px-3 py-3 text-xs font-black uppercase tracking-wide text-foreground transition-colors hover:border-foreground"
+                className="rounded-lg border border-white/40 bg-neutral-900 px-3 py-3 text-xs font-black uppercase tracking-wide text-white transition-colors hover:border-white"
               >
                 <FlipText text="Cookies anpassen" />
               </button>
