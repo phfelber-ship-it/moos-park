@@ -210,29 +210,32 @@ export default function CookieConsent() {
           >
             <FlipText text="Alle akzeptieren" />
           </button>
-          {/* Ablehnen bewusst gleich gross und gut lesbar (gleichwertig zu
-              "Alle akzeptieren"), damit die Entscheidung frei bleibt. */}
-          <button
-            onClick={rejectAll}
-            className="rounded-lg border border-foreground/40 px-6 py-3.5 text-sm font-black uppercase tracking-wide text-foreground transition-colors hover:border-foreground"
-          >
-            <FlipText text="Ablehnen" />
-          </button>
-          {details ? (
+          {/* "Nur essenzielle" ist ein vollwertiger Knopf in gleicher Hoehe
+              wie "Cookies anpassen", damit Ablehnen genauso leicht bleibt
+              wie Akzeptieren. */}
+          <div className="grid grid-cols-2 gap-2">
             <button
-              onClick={saveSelection}
-              className="rounded-lg border border-foreground/20 px-6 py-2.5 text-xs font-black uppercase tracking-wide text-foreground transition-colors hover:border-foreground"
+              onClick={rejectAll}
+              className="rounded-lg border border-foreground/40 px-3 py-3 text-xs font-black uppercase tracking-wide text-foreground transition-colors hover:border-foreground"
             >
-              <FlipText text="Auswahl speichern" />
+              <FlipText text="Nur essenzielle" />
             </button>
-          ) : (
-            <button
-              onClick={() => setDetails(true)}
-              className="py-1.5 text-center text-xs font-bold text-foreground/60 underline"
-            >
-              Einstellungen
-            </button>
-          )}
+            {details ? (
+              <button
+                onClick={saveSelection}
+                className="rounded-lg border border-foreground/40 px-3 py-3 text-xs font-black uppercase tracking-wide text-foreground transition-colors hover:border-foreground"
+              >
+                <FlipText text="Auswahl speichern" />
+              </button>
+            ) : (
+              <button
+                onClick={() => setDetails(true)}
+                className="rounded-lg border border-foreground/40 px-3 py-3 text-xs font-black uppercase tracking-wide text-foreground transition-colors hover:border-foreground"
+              >
+                <FlipText text="Cookies anpassen" />
+              </button>
+            )}
+          </div>
         </div>
       </div>
     </div>
