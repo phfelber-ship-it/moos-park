@@ -45,7 +45,7 @@ export default function Hero({
       >
         <motion.span
           variants={item}
-          className="rounded-lg bg-[#F05310] px-4 py-1.5 text-xs font-black uppercase tracking-wide text-white"
+          className="rounded-lg bg-accent-lime px-4 py-1.5 text-xs font-black uppercase tracking-wide text-black"
         >
           #1 Eventlocation
         </motion.span>
@@ -74,7 +74,7 @@ export default function Hero({
               fullWidth={false}
               className={
                 action.filled
-                  ? "block w-full rounded-lg bg-[#F05310] px-6 py-2.5 text-center text-xs font-black uppercase tracking-wide text-white sm:py-3.5 sm:text-sm sm:w-auto"
+                  ? "block w-full rounded-lg bg-accent-lime px-6 py-2.5 text-center text-xs font-black uppercase tracking-wide text-black sm:py-3.5 sm:text-sm sm:w-auto"
                   : "block w-full rounded-lg border border-white/40 px-6 py-2.5 text-center text-xs font-black uppercase tracking-wide text-white transition-colors hover:border-white sm:py-3.5 sm:text-sm sm:w-auto"
               }
             >

@@ -66,7 +66,7 @@ export default function QrCodeWerbungV1Page() {
                     </li>
                   ))}
                 </ul>
-                <span className="mt-8 inline-block rounded-lg bg-[#F05310] px-6 py-2.5 text-xs font-black uppercase tracking-wide text-white transition-transform group-hover:scale-105">
+                <span className="mt-8 inline-block rounded-lg bg-accent-lime px-6 py-2.5 text-xs font-black uppercase tracking-wide text-black transition-transform group-hover:scale-105">
                   <FlipText text={cat.cta} />
                 </span>
               </Link>

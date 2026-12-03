@@ -57,7 +57,7 @@ export default function StepsTimeline({ steps }: { steps: Step[] }) {
               <span
                 className={`absolute left-0 flex h-8 w-8 shrink-0 items-center justify-center rounded-full text-xs font-black transition-colors sm:h-10 sm:w-10 ${
                   done
-                    ? "bg-[#F05310] text-white"
+                    ? "bg-accent-lime text-black"
                     : "bg-foreground/10 text-foreground/50"
                 }`}
               >

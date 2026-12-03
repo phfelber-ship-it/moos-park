@@ -106,7 +106,7 @@ export default function GutscheinConfirmation({
         </p>
         <Link
           href="/events"
-          className="mt-6 block rounded-lg bg-[#F05310] px-8 py-3 text-center text-sm font-black uppercase tracking-wide text-white"
+          className="mt-6 block rounded-lg bg-accent-lime px-8 py-3 text-center text-sm font-black uppercase tracking-wide text-black"
         >
           <FlipText text="Zu den Events" />
         </Link>
@@ -125,7 +125,7 @@ export default function GutscheinConfirmation({
         </p>
         <Link
           href="/gutscheine"
-          className="mt-6 block rounded-lg bg-[#F05310] px-8 py-3 text-center text-sm font-black uppercase tracking-wide text-white"
+          className="mt-6 block rounded-lg bg-accent-lime px-8 py-3 text-center text-sm font-black uppercase tracking-wide text-black"
         >
           <FlipText text="Erneut versuchen" />
         </Link>

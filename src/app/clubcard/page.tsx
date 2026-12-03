@@ -85,7 +85,7 @@ export default function ClubcardPage() {
         </p>
         <a
           href={CTA_HREF}
-          className="mt-8 inline-block rounded-lg bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
+          className="mt-8 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
         >
           <FlipText text="Jetzt Early Bird sichern" />
         </a>
@@ -109,7 +109,7 @@ export default function ClubcardPage() {
                 }`}
               >
                 {tier.highlight && (
-                  <span className="mx-auto -mt-4 mb-3 w-fit rounded-full bg-[#F05310] px-3 py-1 text-[10px] font-black uppercase tracking-wide text-white">
+                  <span className="mx-auto -mt-4 mb-3 w-fit rounded-full bg-accent-lime px-3 py-1 text-[10px] font-black uppercase tracking-wide text-black">
                     Alles inklusive
                   </span>
                 )}
@@ -136,7 +136,7 @@ export default function ClubcardPage() {
                 </p>
                 <a
                   href={CTA_HREF}
-                  className="mt-6 inline-block rounded-lg bg-[#F05310] px-6 py-2.5 text-xs font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
+                  className="mt-6 inline-block rounded-lg bg-accent-lime px-6 py-2.5 text-xs font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
                 >
                   <FlipText text="Jetzt sichern" />
                 </a>
@@ -220,7 +220,7 @@ export default function ClubcardPage() {
         </h2>
         <a
           href={CTA_HREF}
-          className="mt-8 inline-block rounded-lg bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
+          className="mt-8 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
         >
           <FlipText text="Jetzt Early Bird sichern" />
         </a>

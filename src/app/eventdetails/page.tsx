@@ -233,7 +233,7 @@ export default async function EventDetailPage({
           <div className="mt-10 text-center">
             <Link
               href="/events"
-              className="inline-block rounded-lg bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
+              className="inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
             >
               <FlipText text="Alle Events ansehen" />
             </Link>

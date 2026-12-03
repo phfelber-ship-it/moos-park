@@ -149,7 +149,7 @@ export default function AppPage() {
                 key={title}
                 className="rounded-xl border border-foreground/8 bg-foreground/[0.025] p-6"
               >
-                <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#F05310] text-white">
+                <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-accent-lime text-black">
                   <Icon />
                 </div>
                 <h3 className="mt-4 font-black uppercase leading-tight text-foreground">

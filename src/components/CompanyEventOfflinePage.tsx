@@ -31,7 +31,7 @@ export default function CompanyEventOfflinePage({ eventName }: { eventName: stri
       <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
         <a
           href={`mailto:s.geisler@moos-park.de?subject=${encodeURIComponent(`Anfrage ${eventName}`)}`}
-          className="inline-block rounded-lg bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
+          className="inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
         >
           <FlipText text="Kontakt aufnehmen" />
         </a>

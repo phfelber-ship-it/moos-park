@@ -353,7 +353,7 @@ export default function ReservationWizard({
                     type="button"
                     onClick={() => scrollAreas(-1)}
                     aria-label="Vorheriger Bereich"
-                    className="absolute -left-5 top-1/3 z-10 hidden h-14 w-14 items-center justify-center rounded-full bg-[#F05310] pb-1 text-4xl font-black leading-none text-white shadow-xl ring-2 ring-background transition-transform hover:scale-110 md:flex"
+                    className="absolute -left-5 top-1/3 z-10 hidden h-14 w-14 items-center justify-center rounded-full bg-accent-lime pb-1 text-4xl font-black leading-none text-black shadow-xl ring-2 ring-background transition-transform hover:scale-110 md:flex"
                   >
                     ‹
                   </button>
@@ -361,7 +361,7 @@ export default function ReservationWizard({
                     type="button"
                     onClick={() => scrollAreas(1)}
                     aria-label="Nächster Bereich"
-                    className="absolute -right-5 top-1/3 z-10 hidden h-14 w-14 items-center justify-center rounded-full bg-[#F05310] pb-1 text-4xl font-black leading-none text-white shadow-xl ring-2 ring-background transition-transform hover:scale-110 md:flex"
+                    className="absolute -right-5 top-1/3 z-10 hidden h-14 w-14 items-center justify-center rounded-full bg-accent-lime pb-1 text-4xl font-black leading-none text-black shadow-xl ring-2 ring-background transition-transform hover:scale-110 md:flex"
                   >
                     ›
                   </button>
@@ -451,7 +451,7 @@ export default function ReservationWizard({
                   onClick={() => setArrival(slot)}
                   className={`rounded-lg border px-4 py-3 text-sm font-bold transition-colors ${
                     arrival === slot
-                      ? "border-accent-lime bg-[#F05310] text-white"
+                      ? "border-accent-lime bg-accent-lime text-black"
                       : "border-foreground/15 text-foreground hover:border-foreground/40"
                   }`}
                 >
@@ -653,7 +653,7 @@ export default function ReservationWizard({
                   type="button"
                   onClick={submit}
                   disabled={status === "sending"}
-                  className="mt-6 inline-block rounded-lg bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
+                  className="mt-6 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
                 >
                   <FlipText
                     text={
