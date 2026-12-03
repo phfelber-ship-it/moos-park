@@ -139,13 +139,6 @@ export default function Header() {
         </svg>
       </Link>
 
-      <Link
-        href="/tickets"
-        className="fixed right-[66px] top-[13px] z-50 flex h-[38px] items-center gap-1.5 rounded-full bg-accent-lime px-4 text-xs font-black uppercase tracking-wide text-black transition-transform duration-300 ease-out hover:scale-105 sm:hidden"
-      >
-        Tickets
-      </Link>
-
       <div
         style={{
           clipPath: open
@@ -230,7 +223,7 @@ export default function Header() {
         </nav>
       </div>
 
-      <div className="fixed left-[68px] top-[19px] z-50 sm:left-[80px] sm:top-[37px]">
+      <div className="fixed left-[80px] top-[37px] z-50 hidden sm:block">
         <ThemeToggle />
       </div>
     </>
