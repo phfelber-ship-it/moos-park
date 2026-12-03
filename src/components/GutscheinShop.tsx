@@ -109,7 +109,7 @@ export default function GutscheinShop({
               onClick={() => pickMotif(m.name)}
               className={`rounded-full border px-4 py-2 text-xs font-bold uppercase tracking-wide transition-colors ${
                 motif === m.name
-                  ? "border-accent-lime bg-accent-lime text-black"
+                  ? "border-accent-lime bg-accent-lime text-white"
                   : "border-foreground/20 text-foreground/70 hover:border-foreground/50"
               }`}
             >
@@ -131,7 +131,7 @@ export default function GutscheinShop({
               onClick={() => setAmountId(t.id)}
               className={`rounded-lg border px-3 py-3 text-sm font-black transition-colors ${
                 amountId === t.id
-                  ? "border-accent-lime bg-accent-lime text-black"
+                  ? "border-accent-lime bg-accent-lime text-white"
                   : "border-foreground/20 text-foreground hover:border-foreground/50"
               }`}
             >
@@ -143,7 +143,7 @@ export default function GutscheinShop({
             onClick={() => setAmountId(CUSTOM)}
             className={`rounded-lg border px-3 py-3 text-sm font-black transition-colors ${
               amountId === CUSTOM
-                ? "border-accent-lime bg-accent-lime text-black"
+                ? "border-accent-lime bg-accent-lime text-white"
                 : "border-foreground/20 text-foreground hover:border-foreground/50"
             }`}
           >
@@ -199,7 +199,7 @@ export default function GutscheinShop({
           type="button"
           disabled={!canContinue}
           onClick={goOn}
-          className="mt-6 w-full rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
+          className="mt-6 w-full rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
         >
           <FlipText text="Weiter" />
         </button>

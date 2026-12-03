@@ -369,7 +369,7 @@ export default function TicketsDataFlow({
           type="button"
           disabled={!canContinue || loading}
           onClick={startPurchase}
-          className="mt-6 w-full rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
+          className="mt-6 w-full rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
         >
           <FlipText text={loading ? "Reserviert..." : "Weiter"} />
         </button>
@@ -491,7 +491,7 @@ export function PaymentForm({
         type="button"
         disabled={!stripe || submitting}
         onClick={pay}
-        className="mt-6 w-full rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
+        className="mt-6 w-full rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
       >
         <FlipText text={submitting ? "Wird bezahlt..." : "Jetzt bezahlen"} />
       </button>

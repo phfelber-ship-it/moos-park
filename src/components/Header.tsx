@@ -61,7 +61,7 @@ export default function Header() {
         aria-label={open ? "Menü schließen" : "Menü öffnen"}
         className={`fixed left-2 top-2 z-50 sm:left-4 sm:top-4 ${CIRCLE_BTN}`}
       >
-        <span className="relative flex h-[22px] w-[22px] items-center justify-center text-black">
+        <span className="relative flex h-[22px] w-[22px] items-center justify-center text-white">
           <svg
             width="22"
             height="22"
@@ -115,7 +115,7 @@ export default function Header() {
       <Link
         href="/tickets"
         aria-label="Tickets kaufen"
-        className="fixed right-2 top-2 z-50 flex h-[46px] w-[46px] items-center justify-center rounded-full bg-green-500 text-black shadow-[var(--header-shadow)] transition-[transform,box-shadow] duration-300 ease-out hover:scale-105 sm:right-4 sm:top-4"
+        className="fixed right-2 top-2 z-50 flex h-[46px] w-[46px] items-center justify-center rounded-full bg-accent-lime text-white shadow-[var(--header-shadow)] transition-[transform,box-shadow] duration-300 ease-out hover:scale-105 sm:right-4 sm:top-4"
       >
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
           <path

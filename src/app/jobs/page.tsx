@@ -111,7 +111,7 @@ export default async function JobsPage() {
               </p>
               <a
                 href="mailto:kontakt@moos-park.de"
-                className="mt-6 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+                className="mt-6 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
               >
                 <FlipText text="Jetzt bewerben" />
               </a>

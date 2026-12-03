@@ -176,7 +176,7 @@ export default function SeoFixReviewDialog({
             type="button"
             onClick={apply}
             disabled={applying || Object.values(selected).every((v) => !v)}
-            className="rounded-lg bg-accent-lime px-6 py-2.5 text-xs font-black uppercase tracking-wide text-black transition-transform hover:scale-105 disabled:opacity-40"
+            className="rounded-lg bg-accent-lime px-6 py-2.5 text-xs font-black uppercase tracking-wide text-white transition-transform hover:scale-105 disabled:opacity-40"
           >
             <FlipText text={applying ? "Wird umgesetzt..." : "Umsetzen"} />
           </button>

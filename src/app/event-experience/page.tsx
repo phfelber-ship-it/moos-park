@@ -134,7 +134,7 @@ export default async function EventExperiencePage() {
         </p>
         <a
           href="#anmeldung"
-          className="mt-10 inline-block rounded-lg bg-accent-lime px-10 py-4 text-base font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+          className="mt-10 inline-block rounded-lg bg-accent-lime px-10 py-4 text-base font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
         >
           <FlipText text="Jetzt Platz sichern" />
         </a>
@@ -319,7 +319,7 @@ export default async function EventExperiencePage() {
             </p>
             <a
               href="mailto:s.geisler@moos-park.de?subject=Anfrage%20Event%20Exp."
-              className="mt-6 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+              className="mt-6 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
             >
               <FlipText text="Kontakt aufnehmen" />
             </a>

@@ -213,7 +213,7 @@ export default async function EventlocationPage() {
 
           <a
             href="#anfragen"
-            className="mt-8 inline-block rounded-full bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+            className="mt-8 inline-block rounded-full bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
           >
             <FlipText text="Unvergesslich werden" />
           </a>

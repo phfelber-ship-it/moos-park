@@ -129,7 +129,7 @@ export default function ScannerOverview({
                   type="button"
                   onClick={() => checkIn(t.code)}
                   disabled={busyCode === t.code}
-                  className="rounded-lg bg-accent-lime px-4 py-2 text-xs font-black uppercase tracking-wide text-black transition-transform hover:scale-105 disabled:opacity-50"
+                  className="rounded-lg bg-accent-lime px-4 py-2 text-xs font-black uppercase tracking-wide text-white transition-transform hover:scale-105 disabled:opacity-50"
                 >
                   {busyCode === t.code ? "…" : "Einchecken"}
                 </button>

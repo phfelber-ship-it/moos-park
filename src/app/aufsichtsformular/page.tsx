@@ -208,7 +208,7 @@ export default function AufsichtsformularPage() {
         </p>
         <Link
           href="/events"
-          className="mt-6 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+          className="mt-6 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
         >
           <FlipText text="Hier geht's zu unseren Events" />
         </Link>
