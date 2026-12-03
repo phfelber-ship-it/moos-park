@@ -36,6 +36,7 @@ export default function Header() {
   const [origin, setOrigin] = useState({ x: 40, y: 40 });
   const btnRef = useRef<HTMLButtonElement>(null);
   const pathname = usePathname();
+  const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -43,6 +44,14 @@ export default function Header() {
       document.body.style.overflow = "";
     };
   }, [open]);
+
+  // Mobile Kopfleiste: anfangs ganz frei, erst beim Scrollen leicht gläsern.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   const toggle = () => {
     if (!open && btnRef.current) {
@@ -55,10 +64,20 @@ export default function Header() {
 
   return (
     <>
-      {/* Mobil: durchgehende Kopfleiste mit Logo links und Menue rechts. */}
+      {/* Mobil: Kopfleiste mit Logo links und Menü rechts. Oben ganz frei,
+          beim Scrollen leicht durchsichtig/gläsern, unten weich auslaufend
+          (keine harte Linie). */}
       <div
         aria-hidden="true"
-        className="pointer-events-none fixed inset-x-0 top-0 z-[45] h-16 border-b border-foreground/10 bg-background/85 backdrop-blur sm:hidden"
+        style={{
+          WebkitMaskImage:
+            "linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%)",
+          maskImage:
+            "linear-gradient(to bottom, #000 0%, #000 55%, transparent 100%)",
+        }}
+        className={`pointer-events-none fixed inset-x-0 top-0 z-[45] h-[92px] bg-gradient-to-b from-background/70 via-background/40 to-transparent backdrop-blur-md transition-opacity duration-300 sm:hidden ${
+          scrolled ? "opacity-100" : "opacity-0"
+        }`}
       />
       <button
         ref={btnRef}
