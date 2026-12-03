@@ -121,7 +121,7 @@ export default function RoomImageRotator({
             type="button"
             aria-label="Vorheriges Bild"
             onClick={() => goTo(-1)}
-            className="absolute left-2 top-1/2 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-black/40 text-white backdrop-blur transition-colors hover:bg-accent-lime hover:text-black"
+            className="absolute left-2 top-1/2 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-black/40 text-black backdrop-blur transition-colors hover:bg-accent-lime hover:text-black"
           >
             <Arrow dir="left" />
           </button>
@@ -129,7 +129,7 @@ export default function RoomImageRotator({
             type="button"
             aria-label="Nächstes Bild"
             onClick={() => goTo(1)}
-            className="absolute right-2 top-1/2 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-black/40 text-white backdrop-blur transition-colors hover:bg-accent-lime hover:text-black"
+            className="absolute right-2 top-1/2 z-10 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full bg-black/40 text-black backdrop-blur transition-colors hover:bg-accent-lime hover:text-black"
           >
             <Arrow dir="right" />
           </button>
