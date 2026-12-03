@@ -207,7 +207,7 @@ export default function CookieConsent() {
         <div className="flex w-full flex-col items-stretch gap-2 md:w-72 md:shrink-0">
           <button
             onClick={acceptAll}
-            className="rounded-lg bg-[#F05310] px-6 py-3.5 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-[1.02]"
+            className="rounded-lg bg-[#F05310] px-6 py-3.5 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-[1.02]"
           >
             <FlipText text="Alle akzeptieren" />
           </button>
