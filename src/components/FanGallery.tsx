@@ -168,7 +168,7 @@ export default function FanGallery({ photos }: { photos: FanPhoto[] }) {
             type="button"
             aria-label="Vorheriges Bild"
             onClick={() => step(-1)}
-            className="absolute left-2 top-1/2 z-[60] flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-foreground/10 text-foreground backdrop-blur transition-colors hover:bg-accent-lime hover:text-black sm:left-6"
+            className="absolute left-2 top-1/2 z-[60] flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-foreground/10 text-foreground backdrop-blur transition-colors hover:bg-[#F05310] hover:text-white sm:left-6"
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
               <path
@@ -184,7 +184,7 @@ export default function FanGallery({ photos }: { photos: FanPhoto[] }) {
             type="button"
             aria-label="Nächstes Bild"
             onClick={() => step(1)}
-            className="absolute right-2 top-1/2 z-[60] flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-foreground/10 text-foreground backdrop-blur transition-colors hover:bg-accent-lime hover:text-black sm:right-6"
+            className="absolute right-2 top-1/2 z-[60] flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-foreground/10 text-foreground backdrop-blur transition-colors hover:bg-[#F05310] hover:text-white sm:right-6"
           >
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
               <path

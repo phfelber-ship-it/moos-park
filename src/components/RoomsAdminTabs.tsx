@@ -24,7 +24,7 @@ export default function RoomsAdminTabs({ rooms }: { rooms: RoomData[] }) {
             onClick={() => setActive(i)}
             className={`rounded-lg px-4 py-2 text-xs font-black uppercase tracking-wide transition-colors ${
               i === active
-                ? "bg-accent-lime text-black"
+                ? "bg-[#F05310] text-white"
                 : "bg-foreground/5 text-foreground/60 hover:bg-foreground/10"
             }`}
           >

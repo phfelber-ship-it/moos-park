@@ -75,7 +75,7 @@ export default function ClubcardPopup() {
                     "linear-gradient(115deg, transparent 30%, rgba(185,206,173,0.4) 48%, transparent 60%)",
                 }}
               />
-              <span className="relative inline-block rounded-full bg-accent-lime px-3 py-1 text-[10px] font-black uppercase tracking-wide text-black">
+              <span className="relative inline-block rounded-full bg-[#F05310] px-3 py-1 text-[10px] font-black uppercase tracking-wide text-white">
                 Jetzt neu
               </span>
               <h2 className="relative mt-3 text-2xl font-black uppercase leading-tight text-white">
@@ -98,7 +98,7 @@ export default function ClubcardPopup() {
               <a
                 href="/clubcard"
                 onClick={dismiss}
-                className="mt-5 inline-block w-full rounded-lg bg-accent-lime px-6 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+                className="mt-5 inline-block w-full rounded-lg bg-[#F05310] px-6 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
               >
                 <FlipText text="Jetzt entdecken" />
               </a>

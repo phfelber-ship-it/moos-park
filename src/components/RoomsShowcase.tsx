@@ -96,7 +96,7 @@ export default function RoomsShowcase({
 
         <Link
           href="/eventlocation#raeume"
-          className="mt-6 inline-block rounded-full bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+          className="mt-6 inline-block rounded-full bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
         >
           <FlipText text="Mehr erfahren" />
         </Link>

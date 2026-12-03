@@ -269,7 +269,7 @@ export default function EventExperienceForm({
       <button
         type="submit"
         disabled={!canSend || status === "sending"}
-        className="w-fit rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
+        className="w-fit rounded-lg bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
       >
         <FlipText
           text={status === "sending" ? "Wird gesendet..." : "Platz sichern"}

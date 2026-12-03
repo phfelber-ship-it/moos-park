@@ -76,7 +76,7 @@ export default async function Home() {
           <div className="mt-12 text-center">
             <Link
               href="/events"
-              className="inline-block rounded-full bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+              className="inline-block rounded-full bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
             >
               <FlipText text="Alle Events ansehen" />
             </Link>
@@ -97,7 +97,7 @@ export default async function Home() {
           </p>
           <Link
             href="/tanzveranstaltungen"
-            className="mt-8 inline-block rounded-full bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+            className="mt-8 inline-block rounded-full bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
           >
             <FlipText text="Alle Tanztermine ansehen" />
           </Link>
@@ -131,7 +131,7 @@ export default async function Home() {
           <Reveal delay={0.2} className="mt-12 text-center">
             <Link
               href="/galerie"
-              className="inline-block rounded-full bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+              className="inline-block rounded-full bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
             >
               <FlipText text="Alle Galerien ansehen" />
             </Link>
@@ -178,7 +178,7 @@ export default async function Home() {
                 href="https://apps.apple.com/de/app/moos-park/id6739537470"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-8 inline-block rounded-full bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+                className="mt-8 inline-block rounded-full bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
               >
                 <FlipText text="App laden" />
               </a>
@@ -256,7 +256,7 @@ export default async function Home() {
                 href={WHATSAPP_CHANNEL_URL}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="mt-8 inline-block rounded-full bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+                className="mt-8 inline-block rounded-full bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
               >
                 <FlipText text="Channel beitreten" />
               </a>

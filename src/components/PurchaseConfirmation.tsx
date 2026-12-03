@@ -141,7 +141,7 @@ export default function PurchaseConfirmation({
         <button
           type="button"
           onClick={downloadPdf}
-          className="mt-6 w-full rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
+          className="mt-6 w-full rounded-lg bg-[#F05310] px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
         >
           <FlipText text="Tickets als PDF herunterladen" />
         </button>
@@ -166,7 +166,7 @@ export default function PurchaseConfirmation({
         </p>
         <Link
           href="/events"
-          className="mt-6 block rounded-lg bg-accent-lime px-8 py-3 text-center text-sm font-black uppercase tracking-wide text-black"
+          className="mt-6 block rounded-lg bg-[#F05310] px-8 py-3 text-center text-sm font-black uppercase tracking-wide text-white"
         >
           <FlipText text="Zurück zu den Events" />
         </Link>
