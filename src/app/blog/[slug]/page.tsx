@@ -134,7 +134,7 @@ export default async function BlogPostPage({
             <Link
               key={link.href}
               href={link.href}
-              className="rounded-lg bg-accent-lime px-5 py-2.5 text-xs font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
+              className="rounded-lg bg-accent-lime px-5 py-2.5 text-xs font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
             >
               {link.label}
             </Link>

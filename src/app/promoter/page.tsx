@@ -97,7 +97,7 @@ export default function PromoterPage() {
         </p>
         <a
           href="#bewerben"
-          className="mt-8 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
+          className="mt-8 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
         >
           <FlipText text="Jetzt Promoter werden" />
         </a>

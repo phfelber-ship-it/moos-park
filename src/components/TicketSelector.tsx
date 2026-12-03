@@ -176,7 +176,7 @@ export default function TicketSelector({
     return (
       <span
         className={`mb-1.5 inline-block rounded-full px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wide ${
-          colors ? "" : "bg-accent-lime text-white"
+          colors ? "" : "bg-accent-lime text-black"
         }`}
         style={
           colors
@@ -360,7 +360,7 @@ export default function TicketSelector({
                       onClick={() => setQty(pool.id, 1, st.available)}
                       className={`flex h-8 w-8 items-center justify-center rounded-full border text-base ${
                         qty > 0
-                          ? "border-accent-lime bg-accent-lime text-white"
+                          ? "border-accent-lime bg-accent-lime text-black"
                           : "border-foreground/25 text-foreground"
                       }`}
                       aria-label="Mehr"
@@ -392,7 +392,7 @@ export default function TicketSelector({
           // Ohne Auswahl bleibt der Button kräftig grün, tut aber nichts.
           if (total === 0) e.preventDefault();
         }}
-        className={`mt-3 block rounded-lg bg-accent-lime px-8 py-3 text-center text-sm font-black uppercase tracking-wide text-white transition-transform ${
+        className={`mt-3 block rounded-lg bg-accent-lime px-8 py-3 text-center text-sm font-black uppercase tracking-wide text-black transition-transform ${
           total === 0 ? "cursor-default" : "hover:scale-105"
         }`}
       >

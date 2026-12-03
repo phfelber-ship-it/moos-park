@@ -54,7 +54,7 @@ export default function SeoCheckPrompt() {
           <button
             type="button"
             onClick={yes}
-            className="rounded-lg bg-accent-lime px-6 py-2.5 text-xs font-black uppercase tracking-wide text-white transition-transform hover:scale-105"
+            className="rounded-lg bg-accent-lime px-6 py-2.5 text-xs font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
           >
             <FlipText text="Ja" />
           </button>

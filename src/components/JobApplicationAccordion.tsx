@@ -121,7 +121,7 @@ function ApplicationForm({
   if (status === "sent") {
     return (
       <div className="flex items-start gap-3 rounded-xl border border-accent-lime/40 bg-accent-lime/10 p-4">
-        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent-lime text-white">
+        <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-accent-lime text-black">
           ✓
         </span>
         <div>
@@ -182,7 +182,7 @@ function ApplicationForm({
           type="file"
           accept="image/*"
           onChange={(e) => setPhoto(e.target.files?.[0] ?? null)}
-          className="w-full rounded-lg border border-foreground/20 bg-background px-4 py-2.5 text-sm text-foreground file:mr-3 file:rounded-md file:border-0 file:bg-accent-lime file:px-3 file:py-1.5 file:text-xs file:font-black file:uppercase file:text-white"
+          className="w-full rounded-lg border border-foreground/20 bg-background px-4 py-2.5 text-sm text-foreground file:mr-3 file:rounded-md file:border-0 file:bg-accent-lime file:px-3 file:py-1.5 file:text-xs file:font-black file:uppercase file:text-black"
         />
       </label>
 
@@ -216,7 +216,7 @@ function ApplicationForm({
       <button
         type="submit"
         disabled={!canSend || status === "sending"}
-        className="w-fit rounded-lg bg-accent-lime px-6 py-2.5 text-xs font-black uppercase tracking-wide text-white transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
+        className="w-fit rounded-lg bg-accent-lime px-6 py-2.5 text-xs font-black uppercase tracking-wide text-black transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
       >
         <FlipText text={status === "sending" ? "Wird gesendet..." : "Jetzt bewerben"} />
       </button>

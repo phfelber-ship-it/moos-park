@@ -75,7 +75,7 @@ export default function UnsubscribePage({
             type="button"
             onClick={submit}
             disabled={status === "sending"}
-            className="mt-6 w-full rounded-lg bg-accent-lime px-6 py-3 text-sm font-black uppercase tracking-wide text-white transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
+            className="mt-6 w-full rounded-lg bg-accent-lime px-6 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105 disabled:pointer-events-none disabled:opacity-40"
           >
             <FlipText
               text={status === "sending" ? "Wird abgemeldet..." : "Jetzt abmelden"}

@@ -89,7 +89,7 @@ export default async function LinksPage() {
               href={l.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="rounded-full bg-accent-lime px-6 py-4 text-lg font-black text-white transition-transform hover:scale-[1.02]"
+              className="rounded-full bg-accent-lime px-6 py-4 text-lg font-black text-black transition-transform hover:scale-[1.02]"
             >
               {l.label}
             </a>
