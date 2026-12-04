@@ -105,8 +105,7 @@ export default function FormularMailSettings({
       <div className="mt-6 rounded-2xl border border-foreground/10 p-6">
         <h2 className="text-lg font-black uppercase text-foreground">Zieladressen</h2>
         <p className="mt-1 text-xs text-foreground/50">
-          Mehrere Empfaenger durch Komma trennen, z.B. „kontakt@moos-park.de,
-          s.geisler@moos-park.de&quot;.
+          Mehrere Empfaenger durch Komma trennen.
         </p>
         <div className="mt-4 flex flex-col gap-4">
           {FORM_KINDS.map((kind) =>

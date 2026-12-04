@@ -318,7 +318,7 @@ export default async function EventExperiencePage() {
               einfach eine E-Mail.
             </p>
             <a
-              href="mailto:s.geisler@moos-park.de?subject=Anfrage%20Event%20Exp."
+              href="mailto:kontakt@moos-park.de?subject=Anfrage%20Event%20Exp."
               className="mt-6 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
             >
               <FlipText text="Kontakt aufnehmen" />

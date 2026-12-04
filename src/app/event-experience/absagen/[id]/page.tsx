@@ -87,8 +87,8 @@ export default function CancelPage({
         <p className="mt-8 text-center text-sm text-red-500">
           Anmeldung konnte nicht geladen werden. Bitte schreiben Sie uns
           direkt an{" "}
-          <a href="mailto:s.geisler@moos-park.de" className="underline">
-            s.geisler@moos-park.de
+          <a href="mailto:kontakt@moos-park.de" className="underline">
+            kontakt@moos-park.de
           </a>
           .
         </p>

@@ -259,8 +259,8 @@ export default function EventExperienceForm({
         <p className="text-sm text-red-500">
           Da ist leider etwas schiefgelaufen. Schreiben Sie uns stattdessen
           gerne direkt an{" "}
-          <a href="mailto:s.geisler@moos-park.de" className="underline">
-            s.geisler@moos-park.de
+          <a href="mailto:kontakt@moos-park.de" className="underline">
+            kontakt@moos-park.de
           </a>
           .
         </p>

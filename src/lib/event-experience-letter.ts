@@ -224,7 +224,7 @@ export async function generateInvitationLetterPdf(
   page.drawText("TELEFON", { x: col2X, y: footerY, size: 5.5, font: bold, color: GREY });
   page.drawText("0160 4986807", { x: col2X + 45, y: footerY, size: 6, font: regular, color: BLACK });
   page.drawText("E-MAIL", { x: col2X, y: footerY - 9, size: 5.5, font: bold, color: GREY });
-  page.drawText("s.geisler@moos-park.de", { x: col2X + 45, y: footerY - 9, size: 6, font: regular, color: BLACK });
+  page.drawText("kontakt@moos-park.de", { x: col2X + 45, y: footerY - 9, size: 6, font: regular, color: BLACK });
   page.drawText("WEBSITE", { x: col2X, y: footerY - 17, size: 5.5, font: bold, color: GREY });
   page.drawText("www.moos-park.de", { x: col2X + 45, y: footerY - 17, size: 6, font: regular, color: BLACK });
 
