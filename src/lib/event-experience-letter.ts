@@ -201,7 +201,7 @@ export async function generateInvitationLetterPdf(
   y = y - qrSize - 42 - 14;
   page.drawText("Herzliche Grüße,", { x: marginX, y, size: 10, font: regular, color: BLACK });
   y -= 14;
-  page.drawText("Sarah Geisler", { x: marginX, y, size: 10, font: bold, color: BLACK });
+  page.drawText("Philipp Felber", { x: marginX, y, size: 10, font: bold, color: BLACK });
 
   // Trennstrich + Fussleiste folgen IMMER dem Textfluss (fester Abstand
   // zur Signatur), NIE eine fixe Mindestposition - sonst kann bei
