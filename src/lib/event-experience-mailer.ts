@@ -42,7 +42,7 @@ export async function sendInvitationMail(input: {
   const apiKey = process.env.RESEND_API_KEY;
   const from =
     process.env.RESEND_FROM_EMAIL ||
-    "moos.park <s.geisler@moos-park.de>";
+    "moos.park <kontakt@moos-park.de>";
 
   if (!apiKey) {
     throw new Error(
@@ -59,10 +59,10 @@ export async function sendInvitationMail(input: {
     body: JSON.stringify({
       from,
       to: [input.to],
-      // Kopie geht bei jedem Versand automatisch an s.geisler@moos-park.de
+      // Kopie geht bei jedem Versand automatisch an kontakt@moos-park.de
       // mit, damit im Team immer nachvollziehbar ist, welche Einladung
       // wann rausgegangen ist.
-      cc: ["s.geisler@moos-park.de"],
+      cc: ["kontakt@moos-park.de"],
       subject: input.subject,
       text: input.body,
       html: input.html,

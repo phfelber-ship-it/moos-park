@@ -163,7 +163,7 @@ export function buildInvitationEmailHtml(params: {
             <td align="center" style="padding-top:32px;">
               <div style="font:400 12px/1.6 Helvetica,Arial,sans-serif;color:${MUTED};">
                 MOOS-PARK GASTRONOMIE GMBH · Rudolf-Diesel-Straße 23 · 86554 Pöttmes<br>
-                s.geisler@moos-park.de
+                kontakt@moos-park.de
               </div>
               <div style="margin-top:10px;${params.registrationId ? "" : "display:none;"}">
                 <a href="${unsubscribeUrl}" style="font:400 11px Helvetica,Arial,sans-serif;color:${MUTED};text-decoration:underline;">

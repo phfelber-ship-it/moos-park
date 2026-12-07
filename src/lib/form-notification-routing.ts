@@ -53,9 +53,8 @@ export const FORM_KIND_SMTP_ENABLED: Record<FormKind, boolean> = {
 };
 
 // Sinnvolle Vorgaben, bis ein Admin sie ueberschreibt - entspricht den
-// bereits im Code verwendeten Mitarbeiter-Adressen (siehe kontakt@moos-park.de
-// bzw. s.geisler@moos-park.de in ContactForm.tsx, event-experience-mailer.ts
-// & Co). Mehrere Zieladressen werden als kommagetrennte Liste in einem
+// bereits im Code verwendeten Adresse (siehe kontakt@moos-park.de in
+// ContactForm.tsx, event-experience-mailer.ts & Co). Mehrere Zieladressen werden als kommagetrennte Liste in einem
 // einzelnen String gespeichert (siehe isPlausibleEmail/sendSmtpMail, das
 // einen kommagetrennten "to"-String direkt an nodemailer durchreicht).
 export const DEFAULT_DESTINATIONS: Record<FormKind, string> = {
@@ -63,8 +62,8 @@ export const DEFAULT_DESTINATIONS: Record<FormKind, string> = {
   reservierung: "kontakt@moos-park.de",
   jobs: "kontakt@moos-park.de",
   veranstaltungsanfrage: "kontakt@moos-park.de",
-  firmenanfrage: "kontakt@moos-park.de, s.geisler@moos-park.de",
-  "event-experience": "s.geisler@moos-park.de",
+  firmenanfrage: "kontakt@moos-park.de",
+  "event-experience": "kontakt@moos-park.de",
   promoter: "kontakt@moos-park.de",
   eventlocation: "kontakt@moos-park.de",
 };
@@ -133,7 +132,7 @@ function isPlausibleSingleEmail(email: string): boolean {
 }
 
 // Akzeptiert sowohl eine einzelne Adresse als auch eine kommagetrennte Liste
-// (z.B. fuer firmenanfrage: kontakt@... UND s.geisler@...). Jeder Eintrag
+// (z.B. "kontakt@..., weitere@..."). Jeder Eintrag
 // muss fuer sich plausibel sein, leere Eintraege (doppeltes Komma, trailing
 // Komma) sind nicht erlaubt.
 export function isPlausibleEmail(value: string): boolean {

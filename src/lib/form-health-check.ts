@@ -3,7 +3,7 @@ import { list, put } from "@vercel/blob";
 // Woechentlicher automatischer Check aller öffentlichen Formulare der Webseite:
 // Seite laedt + Formular ist da + (wo sicher moeglich) Backend akzeptiert
 // eine echte Testeinreichung. Ergebnis wird in Vercel Blob gespeichert und
-// bei Fehlern per Mail an ph.felber@moos-park.de und s.geisler@moos-park.de
+// bei Fehlern per Mail an ph.felber@moos-park.de und kontakt@moos-park.de
 // gemeldet (siehe api/cron/form-health-check/route.ts).
 //
 // WICHTIG: Health-Checks duerfen NIE einen sichtbaren Fake-Eintrag im

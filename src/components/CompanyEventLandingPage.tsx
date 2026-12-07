@@ -192,7 +192,7 @@ export default function CompanyEventLandingPage({ event }: { event: CompanyEvent
               eine E-Mail.
             </p>
             <a
-              href={`mailto:s.geisler@moos-park.de?subject=Anfrage%20${encodeURIComponent(event.name)}`}
+              href={`mailto:kontakt@moos-park.de?subject=Anfrage%20${encodeURIComponent(event.name)}`}
               className="mt-6 inline-block rounded-lg bg-accent-lime px-8 py-3 text-sm font-black uppercase tracking-wide text-black transition-transform hover:scale-105"
             >
               <FlipText text="Kontakt aufnehmen" />

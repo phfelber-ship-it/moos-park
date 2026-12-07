@@ -104,7 +104,7 @@ export default function EventExperienceInviteDialog({
                 </p>
                 <p className="mt-1 text-sm text-foreground">{preview.email}</p>
                 <p className="mt-0.5 text-xs text-foreground/40">
-                  CC: s.geisler@moos-park.de
+                  CC: kontakt@moos-park.de
                 </p>
               </div>
 
