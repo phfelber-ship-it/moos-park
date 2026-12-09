@@ -59,7 +59,15 @@ export default function PurchaseConfirmation({
           w.dataLayer.push({
             event: "purchase_confirmed",
             transaction_id: purchaseRequest.id,
+            // ACHTUNG Namensfalle: "event_id" ist hier die Clubscale-
+            // Veranstaltung (die Party), NICHT die Meta-Deduplizierungs-ID.
+            // Alle Kaeufe derselben Party teilen sich diesen Wert.
             event_id: purchaseRequest.eventID,
+            // Deduplizierungs-ID fuer Meta: eindeutig je Bestellung und
+            // identisch mit event_id in /api/track/meta-purchase. Das
+            // Meta-Pixel-Tag im GTM muss sein Feld "eventID" auf DIESE
+            // Variable legen, sonst dedupliziert Meta nicht.
+            meta_event_id: purchaseRequest.id,
             value: Math.round(purchaseRequest.total) / 100,
             currency: "EUR",
           });
