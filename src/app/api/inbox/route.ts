@@ -6,6 +6,7 @@ import {
   recordSmtpFailure,
   type FormKind,
 } from "@/lib/form-notification-routing";
+import { rateLimit, clientKey, tooManyRequests } from "@/lib/rate-limit";
 
 // "bewerbung" und "reservierung" bewusst NICHT (mehr) hier - laufen
 // ausschliesslich ueber Clubscale, siehe HIDDEN_TYPES in lib/inbox.ts.
@@ -35,6 +36,10 @@ const INBOX_TO_FORM_KIND: Partial<Record<InboxType, FormKind>> = {
 // ueber den eigentlichen Versand (sendContactMail/createReservation/
 // createJobApplication), da dieser Aufruf unabhaengig davon passiert.
 export async function POST(request: Request) {
+  // Drosselung: 5 Einsendungen je IP in 10 Minuten (siehe lib/rate-limit.ts).
+  const limited = rateLimit(clientKey(request, "inbox"), 5, 10 * 60 * 1000);
+  if (!limited.ok) return tooManyRequests(limited.retryAfter);
+
   const body = (await request.json().catch(() => null)) as {
     type?: string;
     name?: string;
