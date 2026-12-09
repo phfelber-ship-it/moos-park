@@ -3,8 +3,13 @@ import { createCompanyRequest } from "@/lib/companies";
 import { sendContactMail } from "@/lib/clubscale";
 import { sendSmtpMail } from "@/lib/smtp-mailer";
 import { getFormNotificationRouting, recordSmtpFailure } from "@/lib/form-notification-routing";
+import { rateLimit, clientKey, tooManyRequests } from "@/lib/rate-limit";
 
 export async function POST(request: Request) {
+  // Drosselung: 5 Einsendungen je IP in 10 Minuten (siehe lib/rate-limit.ts).
+  const limited = rateLimit(clientKey(request, "firmenanfrage"), 5, 10 * 60 * 1000);
+  if (!limited.ok) return tooManyRequests(limited.retryAfter);
+
   const body = await request.json().catch(() => null);
   if (!body) {
     return NextResponse.json({ error: "Ungültige Anfrage." }, { status: 400 });

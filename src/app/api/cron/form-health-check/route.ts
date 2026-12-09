@@ -69,12 +69,17 @@ export async function runAndStore(origin: string) {
 }
 
 export async function GET(request: Request) {
+  // Fail-closed: ohne gesetztes CRON_SECRET wird GAR NICHT ausgefuehrt.
+  // Frueher war die Pruefung in `if (secret)` gekapselt - fehlte die
+  // Variable, war die Route oeffentlich aufrufbar.
   const secret = process.env.CRON_SECRET;
-  if (secret) {
-    const auth = request.headers.get("authorization");
-    if (auth !== `Bearer ${secret}`) {
-      return NextResponse.json({ error: "Nicht autorisiert." }, { status: 401 });
-    }
+  if (!secret) {
+    console.error("CRON_SECRET ist nicht gesetzt - Cron-Route abgelehnt.");
+    return NextResponse.json({ error: "Nicht autorisiert." }, { status: 401 });
+  }
+  const auth = request.headers.get("authorization");
+  if (auth !== `Bearer ${secret}`) {
+    return NextResponse.json({ error: "Nicht autorisiert." }, { status: 401 });
   }
 
   const origin = new URL(request.url).origin;
