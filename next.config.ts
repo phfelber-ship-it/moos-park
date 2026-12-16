@@ -47,6 +47,12 @@ const nextConfig: NextConfig = {
       // Slash indexiert (alte URL-Struktur) - ohne diesen Redirect 404en
       // die trotz vorhandenem Ziel (?id= wird automatisch durchgereicht).
       { source: "/eventdetails/", destination: "/eventdetails", permanent: true },
+      // Adressen der alten WordPress-Seite, die Google noch kennt.
+      { source: "/index.php", destination: "/", permanent: true },
+      { source: "/index.php/:path*", destination: "/", permanent: true },
+      { source: "/widerrusbelehrung", destination: "/widerruf", permanent: true },
+      { source: "/widerrufsbelehrung", destination: "/widerruf", permanent: true },
+      { source: "/tag/:path*", destination: "/events", permanent: true },
       // /member war kurzzeitig live, bevor die Seite in /clubcard
       // umbenannt wurde.
       { source: "/member", destination: "/clubcard", permanent: true },

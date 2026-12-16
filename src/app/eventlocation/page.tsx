@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/site-url";
 import Image from "next/image";
 import Link from "next/link";
 import { ROOMS } from "@/lib/rooms";
@@ -15,8 +16,6 @@ import {
   FACTS,
 } from "@/lib/eventlocation-content";
 
-const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://moos-park-hmd7.vercel.app";
 
 // Raeume, die auf dieser Seite vorerst ausgeblendet sind (z. B. bis ein Foto
 // vorliegt). Zum Wiedereinblenden den Slug hier entfernen.

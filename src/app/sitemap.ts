@@ -1,9 +1,11 @@
+import { SITE_URL } from "@/lib/site-url";
 import type { MetadataRoute } from "next";
 import { getEvents, getGalleries } from "@/lib/clubscale";
 import { getAllBlogSlugs } from "@/lib/blog-posts";
 
-const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://moos-park-hmd7.vercel.app";
+// Ohne diese Zeile wird die Sitemap nur beim Deploy erzeugt und neu
+// veroeffentlichte Events fehlen bis zum naechsten Deploy.
+export const dynamic = "force-dynamic";
 
 export const STATIC_ROUTES = [
   "",

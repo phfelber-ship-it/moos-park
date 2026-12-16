@@ -1,5 +1,5 @@
-const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://moos-park-hmd7.vercel.app";
+import { SITE_URL } from "@/lib/site-url";
+
 
 // Kurzbeschreibung der Seite fuer KI-Assistenten (llms.txt-Konvention).
 // Nur Fakten, die auch auf der Website stehen.

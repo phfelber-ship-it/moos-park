@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
-import { notFound, redirect } from "next/navigation";
+import { notFound, permanentRedirect, redirect } from "next/navigation";
 import {
   getEvent,
   getEvents,
   getArtists,
+  isEventGone,
   sortTags,
   tagClasses,
 } from "@/lib/clubscale";
@@ -73,6 +74,9 @@ export default async function EventDetailPage({
   const event = await getEvent(id);
 
   if (!event) {
+    // Geloeschte oder vergangene Events: Besucher und Google zur
+    // Eventuebersicht schicken statt 404.
+    if (await isEventGone(id)) permanentRedirect("/events");
     notFound();
   }
 

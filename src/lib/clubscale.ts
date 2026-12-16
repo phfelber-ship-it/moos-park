@@ -197,6 +197,23 @@ export async function getEvent(id: string): Promise<ClubscaleEvent | null> {
   return events.find((e) => e.id === id) ?? null;
 }
 
+// true nur, wenn Clubscale gerade (ohne Cache) eine Eventliste liefert und
+// die ID darin fehlt. Bei API-Fehler oder leerer Liste false, damit eine
+// gueltige Eventseite nie versehentlich dauerhaft weitergeleitet wird.
+export async function isEventGone(id: string): Promise<boolean> {
+  try {
+    const res = await fetch(`${API_BASE}/events?currentOrFuture=true`, {
+      cache: "no-store",
+    });
+    if (!res.ok) return false;
+    const data = (await res.json()) as { events?: ClubscaleEvent[] };
+    if (!data.events?.length) return false;
+    return !data.events.some((e) => e.id === id);
+  } catch {
+    return false;
+  }
+}
+
 export async function getArtist(id: string): Promise<Artist | null> {
   const res = await fetch(`${API_BASE}/artists/${id}`, {
     next: { revalidate: 3600 },

@@ -1,3 +1,4 @@
+import { SITE_URL } from "@/lib/site-url";
 import type { MetadataRoute } from "next";
 
 // Solange wir noch nicht live sind, soll die Vorschau-URL nicht indexiert
@@ -11,8 +12,6 @@ const IS_LIVE = process.env.NEXT_PUBLIC_LIVE === "true";
 // /api/favicon bleibt bewusst erreichbar (das Favicon der Seite liegt dort).
 const PRIVATE_PATHS = ["/admin", "/api/admin", "/scanner"];
 
-const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://moos-park-hmd7.vercel.app";
 
 export default function robots(): MetadataRoute.Robots {
   if (!IS_LIVE) {
