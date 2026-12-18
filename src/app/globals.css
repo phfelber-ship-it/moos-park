@@ -191,3 +191,37 @@ button:hover .stagger-text .stagger-char,
 label:hover .stagger-text .stagger-char {
   transform: translateY(-100%);
 }
+
+/* ---------------------------------------------------------------------------
+   EventLayout (moos.park EVENTLOCATION)
+   Eigene Farbwelt NUR innerhalb von .event-theme (siehe
+   components/event/EventChrome.tsx). Ueberschreibt lokal dieselben
+   Variablen, die der Club nutzt - ausserhalb des Wrappers aendert sich nichts.
+   Hell, warm, hochwertig: Creme + Tannengruen + Messing (Siegel-Gruen des
+   Logos bleibt als Markenbezug erkennbar).
+   --------------------------------------------------------------------------- */
+.event-theme {
+  --background: #f7f3ea;
+  --foreground: #16241c;
+  --accent: #b08a3e;
+  --accent-lime: #1f4a37;
+  --event-forest: #1f4a37;
+  --event-forest-deep: #12291f;
+  --event-brass: #b08a3e;
+  --event-sage: #b9cead;
+  --event-paper: #fffdf8;
+  --header-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+  background: var(--background);
+  color: var(--foreground);
+}
+.event-theme .event-serif {
+  font-family: var(--font-event-serif), Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+@media (prefers-reduced-motion: reduce) {
+  .event-theme * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
