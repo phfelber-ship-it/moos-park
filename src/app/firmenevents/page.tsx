@@ -359,7 +359,7 @@ export default function FirmeneventsPage() {
             <Reveal key={o.id}>
               <article
                 id={o.id}
-                className={`grid items-center gap-8 lg:grid-cols-2 lg:gap-14 ${
+                className={`grid grid-cols-1 items-center gap-8 lg:grid-cols-2 lg:gap-14 ${
                   i % 2 ? "lg:[&>div:first-child]:order-2" : ""
                 }`}
               >
@@ -372,8 +372,8 @@ export default function FirmeneventsPage() {
                     className="object-cover"
                   />
                 </div>
-                <div>
-                  <h2 className="event-serif text-3xl leading-tight sm:text-4xl">
+                <div className="min-w-0">
+                  <h2 className="event-serif break-words text-2xl leading-tight [hyphens:auto] sm:text-4xl">
                     {o.title}
                   </h2>
                   <p className="mt-4 leading-relaxed text-foreground/75">
