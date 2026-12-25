@@ -5,6 +5,7 @@ import Link from "next/link";
 import confetti from "canvas-confetti";
 import FlipText from "@/components/FlipText";
 import { getStoredConsent } from "@/components/CookieConsent";
+import { getAttribution } from "@/lib/ad-attribution";
 import {
   getPurchaseRequest,
   ticketsPdfUrl,
@@ -71,6 +72,17 @@ export default function PurchaseConfirmation({
               method: "POST",
               headers: { "Content-Type": "application/json" },
               body: JSON.stringify({ purchaseRequestId, secret }),
+              keepalive: true,
+            }).catch(() => {});
+          }
+
+          // Eigene Auswertung: ueber welche Anzeige kam der Kauf?
+          const attribution = getAttribution();
+          if (attribution) {
+            fetch("/api/track/ad-purchase", {
+              method: "POST",
+              headers: { "Content-Type": "application/json" },
+              body: JSON.stringify({ purchaseRequestId, secret, attribution }),
               keepalive: true,
             }).catch(() => {});
           }

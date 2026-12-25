@@ -96,6 +96,11 @@ const SECTION_GROUPS: SectionGroup[] = [
         text: "Besucher, Seitenaufrufe, Absprungrate & mehr aus Google Analytics.",
       },
       {
+        href: "/admin/werbung",
+        title: "Anzeigen-Käufe",
+        text: "Welche Anzeige wie viele Website-Käufe und wie viel Umsatz gebracht hat.",
+      },
+      {
         href: "/admin/anhaengerwerbung",
         title: "Anhängerwerbung",
         text: "Bannerbilder für Werbe-Anhänger verwalten & Scans/Klicks auswerten.",

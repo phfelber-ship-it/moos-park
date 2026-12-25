@@ -6,6 +6,7 @@ import SiteChrome from "@/components/SiteChrome";
 import GoogleTagManager from "@/components/GoogleTagManager";
 import MetricoolTracker from "@/components/MetricoolTracker";
 import ClickTracker from "@/components/ClickTracker";
+import AdAttributionTracker from "@/components/AdAttributionTracker";
 import RouteChangeEvent from "@/components/RouteChangeEvent";
 import StructuredDataInjector from "@/components/StructuredDataInjector";
 import { buildStructuredData } from "@/lib/structured-data";
@@ -66,6 +67,7 @@ export default function RootLayout({
         <GoogleTagManager />
         <MetricoolTracker />
         <ClickTracker />
+        <AdAttributionTracker />
         <RouteChangeEvent />
         {/* Strukturierte Daten (JSON-LD) laufen bewusst client-seitig statt
             im Server-Rendering - ein Blob-Fetch im Layout/einer Seite
